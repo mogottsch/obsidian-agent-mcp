@@ -95,10 +95,17 @@
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
 - **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
 
+### Non-Functional Requirements
+
+- **NFR-001**: Validation rules for every external input and persisted data shape MUST be explicit.
+- **NFR-002**: Logging or operational visibility requirements for critical flows MUST be defined.
+- **NFR-003**: Required automated test coverage and test levels MUST be stated for the feature.
+- **NFR-004**: Performance, safety, or operational constraints that affect implementation MUST be measurable.
+
 ### Key Entities *(include if feature involves data)*
 
-- **[Entity 1]**: [What it represents, key attributes without implementation]
-- **[Entity 2]**: [What it represents, relationships to other entities]
+- **[Entity 1]**: [What it represents, key attributes, and validation rules without implementation]
+- **[Entity 2]**: [What it represents, relationships to other entities, and important invariants]
 
 ## Success Criteria *(mandatory)*
 
